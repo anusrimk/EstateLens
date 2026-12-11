@@ -1,0 +1,2 @@
+Feature,Target correlation,Closest feature,Absolute correlation,Possible reason
+cat__HouseStyle_SLvl,-0.04132688898312375,cat__HouseStyle_1Story,0.21741876711584968,Rare category

@@ -1,0 +1,6 @@
+Feature,Target correlation,Closest feature,Absolute correlation,Possible reason
+cat__Neighborhood_SWISU,-0.05970216150769572,cat__HouseStyle_2.5Fin,0.3717965477622806,Rare category
+cat__Neighborhood_SawyerW,-0.0027320722420711304,num__HouseAge,0.10760785083912319,Rare category
+cat__HouseStyle_2.5Fin,0.05915208927177446,cat__Neighborhood_SWISU,0.37179654776228055,Rare category
+cat__ExterQual_Fa,-0.11030081773893463,cat__KitchenQual_Fa,0.2771649804515568,Rare category
+cat__ExterQual_Gd,0.46217559502171407,cat__ExterQual_TA,0.9082107175896214,Possible redundant signal
